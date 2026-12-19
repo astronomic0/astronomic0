@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg?v=2" alt="sohum mondal" width="100%"></p>
+<p align="center"><img src="assets/banner.svg?v=3" alt="sohum mondal" width="100%"></p>
 
 ## hi, i'm sohum. 👋
 
