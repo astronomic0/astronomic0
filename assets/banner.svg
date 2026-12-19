@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='840' height='200' viewBox='0 0 840 200'>
+<defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='#58a6ff'/><stop offset='1' stop-color='#a371f7'/></linearGradient></defs>
+<rect width='840' height='200' rx='16' fill='#0d1117'/>
+<rect x='0' y='196' width='840' height='4' fill='url(#g)'/>
+<text x='40' y='90' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='44' font-weight='700' fill='#e6edf3'>Sohum Mondal</text>
+<text x='40' y='128' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='20' fill='#8b949e'>I build a bunch of cool stuff.</text>
+<text x='40' y='162' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif' font-size='16' fill='url(#g)'>apps · tools · personal finance education</text>
+</svg>
