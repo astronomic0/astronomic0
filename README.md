@@ -9,15 +9,13 @@ I build a bunch of cool stuff: apps, tools, and whatever idea I can't stop think
 
 ### 🛠️ Things I've built
 <p>
-  <img src="assets/right-on-time.svg" alt="Right on Time" width="49%">
-  <img src="assets/weather-or-not.svg" alt="Weather or Not" width="49%">
+  <a href="https://github.com/astronomic0/right-on-time"><img src="assets/right-on-time.svg" alt="Right on Time" width="49%"></a>
+  <a href="https://github.com/astronomic0/weather-or-not"><img src="assets/weather-or-not.svg" alt="Weather or Not" width="49%"></a>
 </p>
 <p>
-  <img src="assets/noteorious.svg" alt="Noteorious" width="49%">
+  <a href="https://github.com/astronomic0/noteorious"><img src="assets/noteorious.svg" alt="Noteorious" width="49%"></a>
 </p>
 
 ### 📫 Find me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sohum-mondal-149707453/)
 [![SOTD](https://img.shields.io/badge/senseonthedollar.com-3fb950?style=for-the-badge&logo=googlechrome&logoColor=white)](https://senseonthedollar.com)
-
-<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=astronomic0&theme=github-compact&hide_border=true" alt="Contribution graph" width="100%"></p>
