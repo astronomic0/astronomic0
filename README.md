@@ -1,4 +1,5 @@
 <p align="center"><img src="https://raw.githubusercontent.com/astronomic0/astronomic0/main/assets/banner.svg?v=4" alt="sohum mondal" width="100%"></p>
+
 ## hi, i'm sohum. 👋
 
 i build things that i think of, whenever i want to. i also run **sense on the dollar**, a personal finance literacy initiative to teach students across the nation.
